@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Tech Articles</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script>
+    if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark-mode");
+    }
+</script>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-blog"></i> Blog
+            </a>
+            <div class="navbar-buttons ms-auto">
+                <a href="../index.html" class="btn btn-outline-light btn-back" title="Back to Home">
+                    <i class="fas fa-arrow-left"></i> Home
+                </a>
+                <button id="themeToggle" class="btn btn-outline-light">
+                    <i class="fas fa-moon"></i> Dark
+                </button>
+            </div>
+        </div>
+    </nav>
+ 
+    <main class="container mt-5 pt-4">
+        <h1 class="text-center mb-5">
+            <i class="fas fa-newspaper"></i> Blog Articles
+        </h1>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="card mb-4">
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h4 class="card-title">
+                                <i class="fas fa-laravel text-danger"></i> Laravel Tips for Beginners
+                            </h4>
+                            <span class="badge bg-primary">Tutorial</span>
+                        </div>
+
+                        <small class="text-muted">
+                            <i class="fas fa-calendar-alt"></i> 2026-06-18
+                        </small>
+
+                         <p class="mt-3">
+                            Laravel is one of the most powerful PHP frameworks...
+                        </p>
+
+                        <p class="extra-content d-none mt-3 text-muted">
+                            Laravel provides features like routing, middleware, Eloquent ORM, and service containers.
+                            It helps developers build scalable backend applications with clean architecture and high performance.
+                        </p>
+
+                        <button class="btn btn-primary read-more">
+                            <i class="fas fa-arrow-right"></i> Read More
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="card mb-4">
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h4 class="card-title">
+                                <i class="fas fa-plug"></i> RESTful API Design
+                            </h4>
+                            <span class="badge bg-success">API</span>
+                        </div>
+
+                        <small class="text-muted">
+                            <i class="fas fa-calendar-alt"></i> 2026-05-10
+                        </small>
+
+                         <p class="mt-3">
+                            Designing clean and scalable RESTful APIs is essential for backend development...
+                        </p>
+
+                        <p class="extra-content d-none mt-3 text-muted">
+                            A well-designed API should follow standard HTTP methods, use proper status codes,
+                            and maintain consistency in endpoint naming. Using Laravel, APIs can be structured
+                            with a clean and intuitive interface.
+                        </p>
+
+                        <button class="btn btn-primary read-more">
+                            <i class="fas fa-arrow-right"></i> Read More
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="card mb-4">
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h4 class="card-title">
+                                <i class="fas fa-database text-warning"></i> Database Optimization
+                            </h4>
+                            <span class="badge bg-warning">Performance</span>
+                        </div>
+
+                        <small class="text-muted">
+                            <i class="fas fa-calendar-alt"></i> 2026-04-01
+                        </small>
+
+                         <p class="mt-3">
+                            Database performance is a key factor in backend system scalability...
+                        </p>
+
+                        <p class="extra-content d-none mt-3 text-muted">
+                            Optimization techniques include indexing frequently queried columns,
+                            avoiding N+1 problems, using eager loading in ORM systems like Eloquent,
+                            and designing proper relational schemas to reduce redundancy and improve performance.
+                        </p>
+
+                        <button class="btn btn-primary read-more">
+                            <i class="fas fa-arrow-right"></i> Read More
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="card mb-4">
+
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h4 class="card-title">
+                                <i class="fas fa-layer-group text-info"></i> System Architecture & Clean Code
+                            </h4>
+                            <span class="badge bg-info">Architecture</span>
+                        </div>
+
+                        <small class="text-muted">
+                            <i class="fas fa-calendar-alt"></i> 2026-03-15
+                        </small>
+
+                         <p class="mt-3">
+                            Building scalable backend systems requires strong architecture principles...
+                        </p>
+
+                        <p class="extra-content d-none mt-3 text-muted">
+                            Using layered architecture (Controller, Service, Repository) helps separate concerns,
+                            improves testability, and makes the system easier to maintain. Applying SOLID principles
+                            ensures that the codebase remains flexible and extendable as the system grows.
+                        </p>
+
+                        <button class="btn btn-primary read-more">
+                            <i class="fas fa-arrow-right"></i> Read More
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            <i class="fas fa-copyright"></i> 2026 My Blog. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/blog.js"></script>
+</body>
+
+</html>

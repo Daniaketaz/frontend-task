@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel='stylesheet' href='../css/style.css'>
+    <script>
+    if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark-mode");
+    }
+</script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-code"></i> Dania Portfolio
+                </a>
+                <div class="navbar-buttons ms-auto">
+                    <a href="../index.html" class="btn btn-outline-light btn-back" title="Back to Home">
+                        <i class="fas fa-arrow-left"></i> Home
+                    </a>
+                    <button id="themeToggle" class="btn btn-outline-light">
+                        <i class="fas fa-moon"></i> Dark
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container text-center mt-5 pt-5">
+
+            <img
+                src="../images/profile.jpg"
+                alt="Profile Picture"
+                class="profile-image">
+            <h1 class="mt-4 fw-bold">
+                Dania Ketaz
+            </h1>
+            <h5 class="text-primary fw-bold">
+                <i class="fas fa-code-branch"></i> Backend Developer & Software Engineer
+            </h5>
+            <p class="lead mt-3 text-muted" style="max-width: 600px; margin: 0 auto;">
+                Backend Developer with a Software Engineering background and hands-on experience 
+                building backend systems using Laravel, PHP, MySQL, and RESTful APIs.
+            </p>
+
+        </section>
+        
+        <!-- <section class="container mt-5 pt-5">
+
+            <h2 class="text-center mb-5">
+                <i class="fas fa-star"></i> My Projects
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-warehouse fa-2x text-primary"></i>
+                            </div>
+                            <h5 class="card-title">
+                                🏭 Food Warehouse Management System
+                            </h5>
+                            <p class="card-text text-muted">
+                                Warehouse management platform with inventory tracking, orders, suppliers, installments and FIFO stock handling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-book-reader fa-2x text-success"></i>
+                            </div>
+                            <h5 class="card-title">
+                                📚 Digital Library Management System
+                            </h5>
+                            <p class="card-text text-muted">
+                                File and document management platform with reservations, access control and tracking workflows.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-child fa-2x text-danger"></i>
+                            </div>
+                            <h5 class="card-title">
+                                👶 Kindergarten Management System
+                            </h5>
+                            <p class="card-text text-muted">
+                                Educational management platform supporting students, teachers, attendance and scheduling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section> -->
+
+        <section class="container mt-5 pt-5">
+
+    <h2 class="text-center mb-5">
+        <i class="fas fa-star"></i> My Projects
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- Food Warehouse -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body d-flex flex-column">
+
+                    <div class="mb-3">
+                        <i class="fas fa-warehouse fa-2x text-primary"></i>
+                    </div>
+
+                    <h5 class="card-title">
+                        🏭 Food Warehouse Management System
+                    </h5>
+
+                    <p class="card-text text-muted">
+                        Warehouse management platform with inventory tracking,
+                        orders, suppliers, installments and FIFO stock handling.
+                    </p>
+
+                    <div class="mt-auto">
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#foodModal">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Digital Library -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body d-flex flex-column">
+
+                    <div class="mb-3">
+                        <i class="fas fa-book-reader fa-2x text-success"></i>
+                    </div>
+
+                    <h5 class="card-title">
+                        📚 Digital Library Management System
+                    </h5>
+
+                    <p class="card-text text-muted">
+                        File and document management platform with reservations,
+                        access control and tracking workflows.
+                    </p>
+
+                    <div class="mt-auto">
+                        <button class="btn btn-success"
+                                data-bs-toggle="modal"
+                                data-bs-target="#libraryModal">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Kindergarten -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body d-flex flex-column">
+
+                    <div class="mb-3">
+                        <i class="fas fa-child fa-2x text-danger"></i>
+                    </div>
+
+                    <h5 class="card-title">
+                        👶 Kindergarten Management System
+                    </h5>
+
+                    <p class="card-text text-muted">
+                        Educational management platform supporting students,
+                        teachers, attendance and scheduling.
+                    </p>
+
+                    <div class="mt-auto">
+                        <button class="btn btn-danger"
+                                data-bs-toggle="modal"
+                                data-bs-target="#kindergartenModal">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOD MODAL ================= -->
+
+<div class="modal fade" id="foodModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    🏭 Food Warehouse Management System
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <p class="fw-medium text-dark">
+                    Designed and developed a comprehensive warehouse management system for food distribution businesses,
+                    covering inventory management, supplier operations, purchasing, sales, customer accounts, installment payments,
+                     and order fulfillment workflows.
+                </p>
+
+                <ul>
+                    <li>Designed and implemented a relational database architecture supporting inventory batches, warehouse transactions, suppliers, customers, and sales operations.</li>
+                    <li>Developed FIFO-based inventory tracking logic to automate stock deduction and improve inventory accuracy</li>
+                    <li>Built RESTful APIs for inventory management, purchasing workflows, sales processing, cart management, and order fulfillment.</li>
+                    <li>Implemented QR-code-based delivery confirmation to improve shipment tracking and verification processes</li>
+                    <li>Developed installment payment management features, including balance tracking, payment scheduling, and debt monitoring.</li>
+                    <li>Designed and implemented a customer loyalty program that automatically awards points based on purchase activity and supports reward redemption.</li>
+                    <li>Applied a layered architecture (Controller, Service, Repository, Request) to improve maintainability, scalability, and code organization.</li>
+                    <li>Developed reporting and analytics modules for sales performance, stock movement, customer balances, supplier accounts, and inventory valuation.</li>
+                    <li>Managed complex business workflows involving more than 15 interconnected entities and multiple operational processes.</li>
+                    <li>Optimized database operations and transaction handling to ensure data consistency and system reliability.</li>
+                </ul>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="https://github.com/Daniaketaz/food-warehouse-managment-system"
+                   target="_blank"
+                   class="btn btn-dark">
+                    <i class="fab fa-github"></i> View Project
+                </a>
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ================= LIBRARY MODAL ================= -->
+
+<div class="modal fade" id="libraryModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    📚 Digital Library Management System
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <p class="fw-medium text-dark">
+                  Developed a secure digital library and document management platform designed to improve document 
+                  organization, accessibility, collaboration, and access control.
+                </p>
+
+                <ul>
+                    <li>Designed and implemented document management workflows for file upload, download, reservation, categorization, and tracking.</li>
+                    <li>Developed file check-in/check-out functionality to prevent concurrent modification conflicts and maintain document integrity.</li>
+                    <li>Implemented Role-Based Access Control (RBAC) with multiple permission levels for secure document access.</li>
+                    <li>Built RESTful APIs for file management, user administration, and permission handling.</li>
+                    <li>Developed file versioning and backup mechanisms to preserve previous document revisions and prevent accidental data loss.</li>
+                    <li>Enabled restoration of historical file versions, allowing users to recover and review earlier document states.</li>
+                    <li>Applied validation and security controls to protect sensitive files and ensure data integrity.</li>
+                    <li>Designed database structures for document metadata, permissions, reservations, and activity records.</li>
+                    <li>Implemented activity tracking and audit logging to monitor file access and document-related operations.</li>
+                    <li>Improved resource organization and retrieval through structured categorization and document management workflows.</li>
+                </ul>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="https://github.com/Daniaketaz/Collaborative-File-Versioning-Access-Control-System"
+                   target="_blank"
+                   class="btn btn-dark">
+                    <i class="fab fa-github"></i> View Project
+                </a>
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ================= KINDERGARTEN MODAL ================= -->
+
+<div class="modal fade" id="kindergartenModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    👶 Kindergarten Management System
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <p class="fw-medium text-dark">
+                    Designed and developed a management platform for educational administration, student tracking,
+                     and classroom organization within kindergarten environments.
+                </p>
+
+                <ul>
+                    <li>Built modules for student management, teacher management, classroom organization, and scheduling.</li>
+                    <li>Implemented attendance tracking workflows and student record management features.</li>
+                    <li>Developed backend RESTful APIs supporting administrative operations and educational processes.</li>
+                    <li>Designed database relationships between students, teachers, classrooms, attendance records, and schedules.</li>
+                    <li>Developed scheduling functionality for classroom activities and teacher assignments.</li>
+                    <li>Applied validation rules and business logic to ensure data accuracy and consistency.</li>
+                    <li>Centralized educational and administrative information to reduce manual processes and improve operational efficiency.</li>
+                    <li>Implemented role-based access controls to support different administrative and teaching responsibilities.</li>
+                    <li>Structured the system to support future enhancements such as parent communication, notifications, and academic progress tracking.</li>
+                </ul>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="https://github.com/Daniaketaz/kindergarten-management-system"
+                   target="_blank"
+                   class="btn btn-dark">
+                    <i class="fab fa-github"></i> View Project
+                </a>
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+        <section class="container text-center mt-5 pt-5 pb-5">
+
+            <h2 class="mb-4">
+                <i class="fas fa-handshake"></i> Connect With Me
+            </h2>
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=danaeketaz@gmail.com"
+                target="_blank"
+                class="btn btn-primary btn-lg m-2">
+                <i class="fas fa-envelope"></i> Email Me
+            </a>
+            <a href="https://github.com/Daniaketaz"
+               class="btn btn-dark btn-lg m-2"
+               target="_blank">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+
+            <a href="https://linkedin.com/in/dania-ketaz"
+               class="btn btn-info btn-lg m-2"
+               target="_blank">
+                <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+         <p>
+            <i class="fas fa-copyright"></i> 2026 Dania Ketaz. All rights reserved.
+        </p>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/navigation.js"></script>
+</body>
+
+</html>
